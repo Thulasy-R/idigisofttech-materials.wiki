@@ -33,7 +33,7 @@ We believe in results driven infrastructure and strive for out-of-the-box soluti
 
 ***
 
-**CONNECT WITH US **<br>
+**CONNECT WITH US **
 **HR Mail:	idigisofttech.business@gmail.com**
 **Website:	http://www.idigisofttech.rf.gd/**
 **Blog   :      https://thulasyr.blogspot.com/**
